@@ -4,6 +4,15 @@ import './style.css';
 import { renderArt } from './artwork.js';
 import { characters, pages, title } from './story.js';
 
+const audioFiles = import.meta.glob('../narration/v1/*.mp3', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+});
+const audioUrls = Object.fromEntries(
+  Object.entries(audioFiles).map(([path, url]) => [path.split('/').at(-1), url]),
+);
+
 const icons = {
   book: '<path d="M12 5.5C9.5 3.8 6.2 3.6 3 5v14c3.2-1.4 6.5-1.2 9 .5 2.5-1.7 5.8-1.9 9-.5V5c-3.2-1.4-6.5-1.2-9 .5Zm0 0v14"/>',
   left: '<path d="m12 5-7 7 7 7M5 12h14"/>',
@@ -31,7 +40,6 @@ const next = get('next-page');
 const listen = get('listen');
 const listenLabel = get('listen-label');
 const audioStatus = get('audio-status');
-const speaker = window.speechSynthesis;
 let currentPage;
 let narration;
 
@@ -153,51 +161,51 @@ function focusAtTop(heading) {
 function stopNarration() {
   if (!narration) return;
 
+  const audio = narration;
   narration = null;
-  speaker.cancel();
+  audio.pause();
+  audio.removeAttribute('src');
+  audio.load();
   listenLabel.textContent = 'Read aloud';
 }
 
-if (speaker && typeof SpeechSynthesisUtterance === 'function') {
-  listen.hidden = false;
-  listen.addEventListener('click', () => {
-    if (narration) {
-      stopNarration();
-      return;
-    }
-
-    const page = pages[currentPage];
-    if (!page) return;
-
-    audioStatus.hidden = true;
-    const spokenText = page.stanzas.map((stanza) => stanza.join(' ')).join(' ');
-    const utterance = new SpeechSynthesisUtterance(spokenText.replaceAll('*', ''));
-    utterance.lang = 'en-US';
-    utterance.rate = 0.85;
-    narration = utterance;
-    listenLabel.textContent = 'Stop reading';
-
-    function finish(failed) {
-      if (narration !== utterance) return;
-
-      narration = null;
-      listenLabel.textContent = 'Read aloud';
-      if (failed) {
-        audioStatus.textContent = 'Read-aloud audio is unavailable on this device.';
-        audioStatus.hidden = false;
-      }
-    }
-
-    utterance.onend = () => finish(false);
-    utterance.onerror = () => finish(true);
-
-    try {
-      speaker.speak(utterance);
-    } catch {
-      finish(true);
-    }
-  });
+function showAudioError() {
+  audioStatus.textContent = 'The read-aloud recording could not play. Try again.';
+  audioStatus.hidden = false;
 }
+
+listen.addEventListener('click', () => {
+  if (narration) {
+    stopNarration();
+    return;
+  }
+
+  const page = pages[currentPage];
+  if (!page) return;
+
+  const source = audioUrls[`${page.scene}.mp3`];
+  if (!source) {
+    showAudioError();
+    return;
+  }
+
+  audioStatus.hidden = true;
+  const audio = new Audio();
+  narration = audio;
+  listenLabel.textContent = 'Stop reading';
+
+  function endPlayback(failed) {
+    if (narration !== audio) return;
+
+    stopNarration();
+    if (failed) showAudioError();
+  }
+
+  audio.addEventListener('ended', () => endPlayback(false), { once: true });
+  audio.addEventListener('error', () => endPlayback(true), { once: true });
+  audio.src = source;
+  audio.play().catch(() => endPlayback(true));
+});
 
 document.querySelector('.skip-link').addEventListener('click', (event) => {
   event.preventDefault();

@@ -1,0 +1,61 @@
+{
+  "service": "Amazon Polly",
+  "engine": "generative",
+  "voice": "Ruth",
+  "language": "en-US",
+  "region": "us-east-1",
+  "format": "mp3",
+  "sampleRateHz": 24000,
+  "manuscript": "manuscript/first-draft.md",
+  "manuscriptSha256": "3826d00c20c3df90beef986f879d2c7e423e08efd236dd58da01e684392b8a2b",
+  "tracks": [
+    {
+      "filename": "spread-01.mp3",
+      "requestCharacters": 171,
+      "ssmlSha256": "6bab5ef25740ad2d56b25007167d5fa32db6731b68daf2d47150872eaf5e8bb4",
+      "sha256": "95ed11f8ec5a9f8bc7d88553665fea75db8e90b18b90b0c84b0fc692ef5c1432"
+    },
+    {
+      "filename": "spread-02.mp3",
+      "requestCharacters": 183,
+      "ssmlSha256": "acf3ec82bb7e759e41461fc5a268c013e5ebc2237ec5359c91ea5de0c16e28a5",
+      "sha256": "4b2cdfabab4711033397b3b9d26f559ca5816ad7b715a2130c6fb635c47f4442"
+    },
+    {
+      "filename": "spread-03.mp3",
+      "requestCharacters": 89,
+      "ssmlSha256": "91f334b7a24c262e5a4ef9e9372859cecd34ac0cd04851cb879b06d38a873e48",
+      "sha256": "1cfdbb7fb94a6071794fd39e53a53fbffe718afea2dadfcad4ac1075fb3e5bd2"
+    },
+    {
+      "filename": "spread-04.mp3",
+      "requestCharacters": 136,
+      "ssmlSha256": "142cafb8edbd7e88d5e87cc3427359de0ab8bcb2515f477e97280b524e43067d",
+      "sha256": "66d62c129b938f7b8fd7e2ad1d21525e3eaeda84f8abff19e463c3761469b9b0"
+    },
+    {
+      "filename": "spread-05.mp3",
+      "requestCharacters": 171,
+      "ssmlSha256": "b0e40c559b17cb9e3a217a233ba78408e4e21b157fac67ebc00e67c978f6810b",
+      "sha256": "b498843bce5d60c36e308731369bac3291bce216788aa49b3d73d43532f90064"
+    },
+    {
+      "filename": "spread-06.mp3",
+      "requestCharacters": 175,
+      "ssmlSha256": "560d5fd22ca0fb03b964489b7b4a859e9d3f79ca882254d3b4b5dc194a81ca05",
+      "sha256": "8986b3bdc0d47c114c321a0522e9c38c5a516a4e1c718a307850f81dc9c707f0"
+    },
+    {
+      "filename": "spread-07.mp3",
+      "requestCharacters": 193,
+      "ssmlSha256": "2ae3fb2066ce612b3b6343a9f1b643064a0a42eee208c7a51beed25806005598",
+      "sha256": "fd3a778d20b22550febe43e85124628303ff56d74c55532b9f2878ac66870b6e"
+    },
+    {
+      "filename": "spread-08.mp3",
+      "requestCharacters": 178,
+      "ssmlSha256": "48dd2e6a65537e6ea92ed4070c412896a23f54b19c40fcc7c901850273f93b1d",
+      "sha256": "44111d6f5be7611b30bfe9ed99fc4301ef3f9e6ede76b51d1ff052f3073f5227"
+    }
+  ]
+}
