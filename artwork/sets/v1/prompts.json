@@ -1,0 +1,211 @@
+{
+  "version": "v1",
+  "generator": "OpenAI built-in ImageGen",
+  "pathBase": "Repository root",
+  "generated": {
+    "character-sheet": {
+      "output": "artwork/references/v1/character-sheet.webp",
+      "inputs": [
+        {
+          "role": "Rendering style",
+          "asset": "LMNOP docs/characters/pip/references/draft/v1/story-book.png",
+          "commit": "1a929c748bbea1e971a6e9ca63ff28f7b3d295a0",
+          "sha256": "a37dfd194c738b55976a82e7842057f809141e5800c7a6504795e0d493f80645"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Reference image 1 is a rendering style reference only. Follow the reference's visual treatment only. Original children's picture book illustration. Soft watercolor-gouache and cut-paper shapes on subtly textured ivory paper, warm pastel lemon gold, muted cornflower blue, sage, mint and peach, soft-edged uncomplicated silhouettes, dot eyes, round cheeks, a quiet uncluttered composition, gentle natural light. Use original characters described here. June is a seven-year-old girl with warm brown skin, two round black puff buns with coral ties, a sunflower t-shirt, denim-blue short overalls, and coral sneakers. Max is her younger brother, a four-year-old boy with brown skin and short dark curls, a mint-and-cream striped t-shirt, rusty orange shorts, blue shoes, and a light purple sock puppet with two black button eyes and a red felt mouth. Mom has the same warm brown skin, dark curly hair tied back, a muted lavender blouse and a sage apron. The lemonade bot is a low mint-painted cardboard shoebox on one red four-wheeled roller skate, a horizontal silver pie tin tray held with a coral bathrobe belt, and a silver spoon winding key protruding from a small visible spring. It has no head or arms in its basic form. Create a landscape master character design sheet for this story on a single warm ivory blank paper background. Four isolated figures in a clean equal-width row with generous margins and clear gaps, from left to right: June full body facing slightly right, the lemonade bot with exactly two lemonade cups on its tray, Max full body with puppet raised in a friendly wave, Mom full body with hands at sides. Every figure fits completely within its own quarter of the sheet and the feet align near the same baseline. Show friendly natural expressions and clear, true colors. No letters, headings, borders, shadows connecting the figures, or watermarks."
+    },
+    "cover": {
+      "output": "artwork/sets/v1/cover.webp",
+      "inputs": [
+        {
+          "role": "Rendering style",
+          "asset": "LMNOP docs/characters/pip/references/draft/v1/story-book.png",
+          "commit": "1a929c748bbea1e971a6e9ca63ff28f7b3d295a0",
+          "sha256": "a37dfd194c738b55976a82e7842057f809141e5800c7a6504795e0d493f80645"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Reference image 1 is a rendering style reference only. Follow the reference's visual treatment only. Original children's picture book illustration. Soft watercolor-gouache and cut-paper shapes on subtly textured ivory paper, warm pastel lemon gold, muted cornflower blue, sage, mint and peach, soft-edged uncomplicated silhouettes, dot eyes, round cheeks, a quiet uncluttered composition, gentle natural light. Use original characters described here. June is a seven-year-old girl with warm brown skin, two round black puff buns with coral ties, a sunflower t-shirt, denim-blue short overalls, and coral sneakers. Max is her younger brother, a four-year-old boy with brown skin and short dark curls, a mint-and-cream striped t-shirt, rusty orange shorts, blue shoes, and a light purple sock puppet with two black button eyes and a red felt mouth. Mom has the same warm brown skin, dark curly hair tied back, a muted lavender blouse and a sage apron. The lemonade bot is a low mint-painted cardboard shoebox on one red four-wheeled roller skate, a horizontal silver pie tin tray held with a coral bathrobe belt, and a silver spoon winding key protruding from a small visible spring. It has no head or arms in its basic form. Create a landscape 3:2 cover illustration without type. In a sunny grassy backyard underneath a broad maple, June kneels at center-left, smiling and cheering on the lemonade robot with its two pale yellow lemonade cups between her and Max. Max peeks over a simple blanket fort on center-right and holds his sock puppet up in greeting. A wobbly yellow paper banner hangs in the trees at upper left with a small painted lemon shape on it. Hints of daisies, a small blue puddle, and a white fence. Simple soft rolling background shapes with a pastel sky and warm sun. Place all three primary figures and each glass in the central 76% of the frame, with extra space above and below. No printed text, block letters, borders, grid or watermarks."
+    },
+    "spread-01": {
+      "output": "artwork/sets/v1/spread-01.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. Late afternoon at the lemonade stand, in front of a broad maple. June stands on her tiptoes at the left, finishing a wobbly yellow paper banner attached to a string. If the banner contains a word, spell it LEMONADE. A pitcher with lemon slices sits on a simple wooden crate table. On the right, younger Max peeks from a light-blue blanket fort, lifting the sock puppet with a silly very thirsty face. Gentle opening scene, clear friendly expressions."
+    },
+    "spread-02": {
+      "output": "artwork/sets/v1/spread-02.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. June crouches next to her finished shoebox robot on a red roller skate. She places exactly two clear cups of lemonade on the shallow circular silver pie tin tray. The bathrobe belt is clearly tied around the box, with the spoon on a spring sticking out as a winding key. A small blue puddle lies slightly ahead on the grass. June looks at her creation with a thoughtful new-idea smile. Skip Max and Mom in this scene."
+    },
+    "spread-03": {
+      "output": "artwork/sets/v1/spread-03.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. June laughing as she adds a small brass order bell and a silver kitchen colander to her mint shoebox bot. The upside-down colander becomes a silly hat on a homemade tiny cardboard head perched to the side of the two lemonade cups. Show the same red skate, pie tin and coral belt. The bell should be legible as a little bell. Warm, merry backyard scene, just June and the robot."
+    },
+    "spread-04": {
+      "output": "artwork/sets/v1/spread-04.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. A low angle view of the mint shoebox robot on its red skate. A small pink bubble machine nozzle is attached and blowing enormous see-through watercolor bubbles in the garden. One especially large bubble lifts a silver upside-down colander up high like a hat; a smaller bubble contains a brass bell. The two lemonades are still safe on the pie tin, visible below. June looks surprised from within the scene. Paint delicate pastel bubble reflections, airy blue-sage background."
+    },
+    "spread-05": {
+      "output": "artwork/sets/v1/spread-05.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. Mom with lavender blouse and sage apron is setting forks and a basket of bread on the edge of a picnic table. In the middle, June looks toward Max with a mildly worried expression, near the shoebox on the skate, two intact lemonades on the pie tin, and a few drifting bubbles. Across the grass, Max pantomimes holding an empty imaginary cup up to his purple sock puppet. Rear left the soft maple and white fence. Balanced composition with action grouped around the center."
+    },
+    "spread-06": {
+      "output": "artwork/sets/v1/spread-06.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. June kneels on the grass next to the plain mint shoebox lemonade bot on the coral roller skate. With one hand she winds the spoon key of the bot. The tray still holds exactly two cups of lemonade. To one side is a little wooden crate clearly holding the removed tiny brass bell and pink bubble blower. Near the crate, a friendly small snail peeks out from beneath an upside-down silver colander hat. Lemon-gold late afternoon sunlight, June looks determined and pleased."
+    },
+    "spread-07": {
+      "output": "artwork/sets/v1/spread-07.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. Lively side view near the garden. The red roller skate under the mint shoebox lemonade bot has just splashed through a small blue puddle, with the two full lemonade cups still upright. Max stands close to the bot and is reaching his free hand toward the silver pie tin with two glasses. His knees have some playful blue water droplets nearby. The lavender sock puppet grins from his other hand. June cheers from the distant lemonade stand. Rounded radishes and curling pea vines border the path. Warm evening light."
+    },
+    "spread-08": {
+      "output": "artwork/sets/v1/spread-08.webp",
+      "inputs": [
+        {
+          "role": "Identity and rendering style",
+          "asset": "artwork/references/v1/character-sheet.webp"
+        }
+      ],
+      "prompt": "Use case: illustration-story. Create a single landscape 3:2 full-bleed picture-book page illustration. Reference image 1 is the master identity and style reference, from left to right June, the lemonade delivery robot, Max with his lavender sock puppet, and Mom. Match the characters' skin, puff buns, outfit, accessories, proportions and design exactly whenever shown. Use the mint shoebox on a single coral roller skate, with silver pie tin, two clear cups of lemonade and a spoon winding key. It normally has no head or arms. Use soft, matte LMNOP-style cut-paper watercolor gouache, subtly textured paper, wide simple color shapes, expressive faces, lemon yellow, muted blue, sage, coral and cream. Set in the same modest backyard with a big maple, a low white fence, a blanket fort, a small vegetable patch and simple grass; include only the background elements visible in this scene. Keep key faces and story props in the central 75% so the desktop crop fits. Do not reproduce the character sheet layout. No border, watermark, type or lettering with the sole exception of a sign explicitly required in the scene. Quiet happy sunset scene under the backyard maple. June has just stepped off a simple wooden swing and stoops to take a sip of lemonade with a funny little pale yellow mustache. Max holds up his lavender sock puppet as though offering June a toast. The purple puppet has a tiny yellow lemonade drip on its front. Mom stands in the softly lit background by the dinner table, smiling. Keep everyone friendly and natural, with warm pink-gold evening sky and a small area of grass in front."
+    }
+  },
+  "exports": {
+    "artwork/references/v1/character-sheet.webp": {
+      "width": 1585,
+      "height": 992,
+      "sha256": "c22278652c99fb81723f79d16e6cfd83fda1eaa55131fdcccc2f47be5275c0e4"
+    },
+    "artwork/references/v1/june.webp": {
+      "width": 392,
+      "height": 840,
+      "sha256": "9decaf96c12f832d437eaec9c8a22000c7b08fa6720e6337a03cadf6a3460052",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/references/v1/lemonade-bot.webp": {
+      "width": 400,
+      "height": 525,
+      "sha256": "b533bbc420663f2a84fc0737ff53c02e932916d34bfbc976aab255fd3ec88ed2",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/references/v1/max.webp": {
+      "width": 372,
+      "height": 704,
+      "sha256": "01d6a13fad5b825693a72fb4652774764dccf3e461a716a2a1267b3840e0af00",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/references/v1/mom.webp": {
+      "width": 393,
+      "height": 951,
+      "sha256": "5f2dfb62f0c0e4f4ed9c315af196860e3264ab3f6706091d58d3b92a07940b33",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/sets/v1/cover.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "186282548d992aaf05a4f94219b80405c6f5991f9fdbf77e24878d223a63830c"
+    },
+    "artwork/sets/v1/june.webp": {
+      "width": 480,
+      "height": 279,
+      "sha256": "25270865f30983e18590cfe41999f5602a5b0d6f9e1a387ebba650385842897e",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/sets/v1/lemonade-bot.webp": {
+      "width": 602,
+      "height": 350,
+      "sha256": "e05c8182307d3cddf07f6e44b4f1501309f35791828929b76688f69f8e701a7e",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/sets/v1/max.webp": {
+      "width": 430,
+      "height": 250,
+      "sha256": "86ded6cb74339dee61fc00ac0776b832af795f12b3d1d3292287c52cddef8c75",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/sets/v1/mom.webp": {
+      "width": 435,
+      "height": 253,
+      "sha256": "870b7f2d7d7a8c9dd6cedf18a243731a6abb692dd5028b9802356c5e178124c4",
+      "source": "artwork/references/v1/character-sheet.webp"
+    },
+    "artwork/sets/v1/spread-01.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "02ad7459b4b2f99d98373bd89cef90119406692d9f8134a3be9f0c533c7da70c"
+    },
+    "artwork/sets/v1/spread-02.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "e09d8aa373bf355d1d795c38edf0e44f4adc904d45fa62861d16bebe8fcdf12e"
+    },
+    "artwork/sets/v1/spread-03.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "71956429d364a8d24e4c01c4f65008c72191ef10dbae68e78e39289d98369fd8"
+    },
+    "artwork/sets/v1/spread-04.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "4cd3327179288a9d265cc277818d70b880512b4f8b1f9b695ff0f835e4d95744"
+    },
+    "artwork/sets/v1/spread-05.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "892ca14d6c8cbee6effcff49b560a3644a740d6387940e5c9d9434ab9a369e05"
+    },
+    "artwork/sets/v1/spread-06.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "9c8405ac1616264b40eee17e88a43cf61069c647ca4c61f65bc97b8405904b59"
+    },
+    "artwork/sets/v1/spread-07.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "62b76977fd39ec53d937541c9115dc0e9701872695ca803224bb84d928a8a4fb"
+    },
+    "artwork/sets/v1/spread-08.webp": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "328e645322f6d528fc48c337ce1ead40eb033447ea5e21946d5e329e8bf17db3"
+    }
+  }
+}

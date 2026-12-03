@@ -1,5 +1,8 @@
 # Ship It Before Dinner!
 
-A read-aloud picture book about a kid inventor, a backyard robot, and one glass of lemonade that really needs to get across the lawn.
+A read-aloud picture book about a kid inventor, a backyard robot, and two glasses of lemonade that really need to get across the lawn.
 
-Start with [the first read-aloud draft](manuscript/first-draft.md). Each spread pairs the words on the page with a cue for the illustrator. The recurring line invites children to chime in.
+Read the illustrated book one page at a time or use **Read aloud** to hear it through a browser voice. The [first read-aloud draft](manuscript/first-draft.md) pairs each spread with an illustrator’s cue.
+
+- [Development and Amplify preview](CONTRIBUTING.md)
+- [Character art and Gemini replacements](artwork/README.md)
