@@ -20,14 +20,7 @@ The reader loads its verse from the [manuscript](manuscript/first-draft.md). Kee
 
 [amplify.jsonc](amplify.jsonc) configures Amplify Gen 3 to install with `npm ci`, run `npm run build`, and serve `dist`. The book is a static frontend with browser-provided narration. [AWS Amplify build configuration](https://docs.aws.amazon.com/amplify/latest/userguide/build-settings-configuration.html)
 
-From an AWS session authenticated for the intended app and region, publish the built site to the preview environment.
-
-```sh
-npm run build
-aws amplifygen3 deploy --env preview --prebuilt dist
-```
-
-To wire up deployment from Git, connect the GitHub repository in that app’s Amplify console and select `main` as its branch. [AWS Amplify continuous deployment from Git](https://docs.aws.amazon.com/amplify/latest/userguide/deploy-your-app-app.html)
+Follow the [showcase deployment runbook](docs/deployment/showcase.md) to verify the AWS account, publish the reviewed build to preview, and check it at phone width.
 
 ## Related
 
